@@ -1,0 +1,124 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: "NotoKufiArabic";
+  src: url("../font/NotoKufiArabic-VariableFont_wght.ttf");
+}
+body {
+  font-family: "NotoKufiArabic", sans-serif;scroll-behavior: smooth;
+}
+html {
+  
+  scroll-padding: 60px;
+}
+section {
+  margin-top: 100px;
+}
+header {
+  margin-top: 80px;
+}
+:root {
+  --maincolor: #2e8bc0;
+}
+section h2 {
+  color: #0a2540;
+  font-weight: bold;
+}
+
+/* navbar */
+nav .downloadBtn {
+  background-color: var(--maincolor);
+}
+.navbar-nav .nav-link.active {
+  transition: all 0.3s;
+  transform: scale(1.05);
+}
+nav .active {
+  background-color: var(--maincolor);
+  color: white !important;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* home */
+#home button {
+  background-color: var(--maincolor);
+  padding: 0.7rem 3rem;
+  font-size: 1.1rem;
+}
+
+/*features */
+#features {
+  background-color: #f4fbff;
+}
+#features i {
+  color: #1c5373;
+  padding: 20px;
+  background-color: #d5e8f2;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+/*work */
+#work span {
+  background-color: #1c5373;
+  padding: 15px;
+  width: 70px;
+  height: 70px;
+  margin: 0 auto;
+  color: white;
+}
+/* Accordion */
+.accordion-button:not(.collapsed) {
+  color: white !important;
+  background-color: rgb(46, 139, 192, 0.9) !important;
+}
+
+.accordion-button:not(.collapsed)::after {
+  filter: brightness(0) invert(1);
+}
+
+.accordion-button {
+  cursor: pointer;
+}
+
+.downloadSection {
+  background-color: #f4fbff;
+}
+#work .downloadSection button {
+  background-color: var(--maincolor);
+  padding: 0.7rem 3rem;
+  font-size: 1.1rem;
+  margin: 10px 0;
+}
+
+#work .downloadSection p {
+  color: var(--maincolor);
+}
+
+/* contact */
+#contact h5 {
+  color: #0a2540;
+  font-weight: bold;
+}
+#contact p {
+  color: gray;
+}
+#contact i {
+  background-color: #0a2540;
+  color: white;
+  transition: all 1s;
+}
+#contact i:hover {
+  background-color: #d5e8f2;
+  color: var(--maincolor);
+  transform: scale(1.1);
+}
+
